@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Everlasting Consultant</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:#fff;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 8%;
+    background:rgba(0,0,0,0.95);
+    border-bottom:1px solid rgba(255,215,0,0.15);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#FFD700;
+}
+
+/* HERO */
+.hero{
+    min-height:90vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:50px 8%;
+    background:
+    radial-gradient(circle at top left,#4a3500,transparent 35%),
+    radial-gradient(circle at bottom right,#2b1d00,transparent 35%),
+    #0d0d0d;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero h1{
+    font-size:60px;
+    color:#FFD700;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    line-height:1.8;
+    color:#d4d4d4;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#FFD700;
+    color:#000;
+    padding:16px 34px;
+    border-radius:12px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+}
+
+/* SECTION */
+.section{
+    padding:80px 8%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    color:#FFD700;
+    margin-bottom:45px;
+}
+
+/* CARD */
+.card{
+    background:#151515;
+    border:1px solid rgba(255,215,0,0.15);
+    border-radius:24px;
+    padding:35px;
+    box-shadow:0 8px 30px rgba(255,215,0,0.08);
+}
+
+.card p{
+    color:#d1d1d1;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* SERVICES */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:#151515;
+    border:1px solid rgba(255,215,0,0.15);
+    border-radius:24px;
+    padding:35px;
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+}
+
+.service-card h3{
+    color:#FFD700;
+    margin-bottom:15px;
+}
+
+.service-card p{
+    color:#d1d1d1;
+    line-height:1.7;
+}
+
+/* CONTACT */
+.contact-card{
+    background:#151515;
+    border:1px solid rgba(255,215,0,0.15);
+    border-radius:24px;
+    padding:40px;
+}
+
+.contact-card p{
+    margin:12px 0;
+    color:#ddd;
+    font-size:17px;
+}
+
+iframe{
+    width:100%;
+    height:350px;
+    border:0;
+    border-radius:20px;
+    margin-top:25px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#050505;
+    color:#aaa;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.logo{
+    font-size:22px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">
+        Everlasting Consultant
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-content">
+
+        <h1>Empowering Growth Through Training & Consulting</h1>
+
+        <p>
+            Everlasting Consultant is committed to helping individuals,
+            students, and organizations unlock their full potential through
+            expert consulting, career-focused training, and strategic guidance.
+            We provide impactful solutions that support professional growth,
+            skill development, and long-term success.
+        </p>
+
+        <a href="tel:+917339529639" class="btn">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="section">
+
+    <h2 class="title">About Us</h2>
+
+    <div class="card">
+
+        <p>
+            Everlasting Consultant is a trusted consulting and training
+            organization dedicated to delivering quality guidance and
+            transformative learning experiences. We focus on helping
+            students, professionals, and businesses strengthen their
+            capabilities through structured training programs,
+            personalized consulting, and career-enhancing solutions.
+            <br><br>
+            Our mission is to bridge the gap between learning and
+            practical success by offering professional mentorship,
+            strategic consulting, and innovative growth opportunities.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+<section class="section">
+
+    <h2 class="title">Our Services</h2>
+
+    <div class="grid">
+
+        <div class="service-card">
+            <h3>Professional Training</h3>
+            <p>
+                Industry-oriented skill development programs
+                designed for students and working professionals.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Career Consulting</h3>
+            <p>
+                Expert career guidance and strategic planning
+                to help individuals achieve professional goals.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Business Consulting</h3>
+            <p>
+                Consulting solutions that support business
+                growth, productivity, and strategic improvement.
+            </p>
+        </div>
+
+        <div class="service-card">
+            <h3>Skill Enhancement</h3>
+            <p>
+                Customized programs focused on professional
+                excellence and future-ready skills.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="section">
+
+    <h2 class="title">Contact Us</h2>
+
+    <div class="contact-card">
+
+        <p><strong>Company:</strong> Everlasting Consultant</p>
+
+        <p>
+            <strong>Address:</strong><br>
+            Balaji Nagar,<br>
+            Chennai, Tamil Nadu 600063
+        </p>
+
+        <p><strong>Phone:</strong> +91 73395 29639</p>
+
+        <p><strong>Email:</strong> everlastingconsultant@gmail.com</p>
+
+        <a href="tel:+917339529639" class="btn">
+            Call Now
+        </a>
+
+        <!-- Single red pin map -->
+        <iframe
+        src="https://www.google.com/maps?q=12.9067,80.0955&z=18&output=embed"
+        loading="lazy"
+        allowfullscreen>
+        </iframe>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Everlasting Consultant | All Rights Reserved
+</footer>
+
+</body>
+</html>
